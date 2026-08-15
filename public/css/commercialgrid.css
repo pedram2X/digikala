@@ -1,0 +1,23 @@
+.fullgrid {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  .maingrid {
+    width: 88%;
+    height: inherit;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 20px 0px;
+    .cards {
+      object-position: center;
+      object-fit: cover;
+      border-radius: 25px;
+      img {
+        width: 283px;
+        height: 220px;
+        border-radius: 25px;
+      }
+    }
+  }
+}

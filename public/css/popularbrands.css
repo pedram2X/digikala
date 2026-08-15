@@ -1,0 +1,90 @@
+.fullpopular {
+  margin-top: 20px;
+  width: 100%;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  .mainpopular {
+    width: 88%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #e0e0e2;
+    border-radius: 16px;
+    padding: 20px 25px;
+    
+    .top{
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        span{
+            font-size: 19px;
+        }
+    }
+  }
+  .bottom{
+    
+      .swiper {
+        width: 100%;
+        height: 150px;
+        padding: 25px 15px;
+      }
+
+      .swiper-slide {
+        width: 90px !important;
+         height: 115px;
+        text-align: center;
+        font-size: 18px;
+        background: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+  }
+}
+.brands{
+    display: flex;
+    flex-direction: column;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid #dddde5;
+    overflow: hidden;
+    border-radius: 5px;
+    padding: 7px;
+    img{
+        width: 90px;
+        height: 55px;
+        object-fit: contain;
+    }
+    p{
+        color: #424750;
+        font-size: 12px;
+        padding-top: 15px;
+        padding-bottom: 5px;
+    }
+}
+
+.mySwiperbrands {
+  --swiper-navigation-color: #bdbdbd;
+}
+
+.mySwiperbrands .swiper-button-next,
+.mySwiperbrands .swiper-button-prev {
+  width: 28px !important;
+  height: 28px !important;
+  border: 1px solid #bdbdbd;
+  border-radius: 50%;
+  background: #fff;
+  color: #bdbdbd !important;
+  margin-top: -14px;
+  padding: 5px;
+}
+
+/* */

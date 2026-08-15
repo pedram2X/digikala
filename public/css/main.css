@@ -1,0 +1,33 @@
+@import url(/public/css/header.css);
+@import url(/public/css/hero.css);
+@import url(/public/css/logocards.css);
+@import url(/public/css/shegeftangiz.css);
+@import url(/public/css/commercialgrid.css);
+@import url(/public/css/phoneswipper.css);
+@import url(/public/css/commercialgrid2.css);
+@import url(/public/css/shegeftangiz2.css);
+@import url(/public/css/dastebandi.css);
+@import url(/public/css/commercialgrid3.css);
+@import url(/public/css/popularbrands.css);
+@import url(/public/css/commercialgrid4.css);
+@import url(/public/css/mostsells.css);
+@import url(/public/css/footer.css);
+@import url(/public/css/campswiper.css);
+@import url(/public/css/shegeftangizhapage.css);
+
+@font-face {
+    font-family: persian-numbers;
+    src: url(/public/fonts/B-NAZANIN.TTF);
+}
+
+@font-face {
+    font-family: iranyekan;
+    src: url(/public/fonts/iranyekanwebmedium.2d4f96e5.136e760rx0pbd.woff);
+}
+*{
+    box-sizing: border-box;
+    padding: o;
+    margin: 0%;
+    font-family: iranyekan;
+    /* font-family: persian-numbers; */
+}

@@ -1,0 +1,96 @@
+.fullmostsell {
+  width: 100%;
+  height: 400px;
+  padding: 20px 0px;
+  display: flex;
+  justify-content: center;
+  .mainsell {
+    width: 88%;
+    border: 1px solid #e0e0e2;
+    border-radius: 18px;
+    padding: 20px 28px;
+    h3 {
+      font-size: 17px;
+      font-weight: 500;
+    }
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: transparent;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+.sellitemmain {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  img {
+    width: 70px !important;
+  }
+}
+.itemsell {
+  width: 78%;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  gap: 8px;
+  justify-content: flex-start;
+  .number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2px 8px;
+    background-color: #ef4056;
+    border-radius: 50%;
+    font-size: 14px;
+    color: whitesmoke;
+  }
+}
+.parts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mySwipersell {
+  --swiper-navigation-color: #bdbdbd;
+}
+
+.mySwipersell .swiper-button-next,
+.mySwipersell .swiper-button-prev {
+  width: 28px !important;
+  height: 28px !important;
+  border: 1px solid #7d7878;
+  border-radius: 50%;
+  background: #fff;
+  color: #7d7878 !important;
+  margin-top: -14px;
+  padding: 8px;
+  font-weight: 900;
+  box-sizing: border-box;
+}
+
+.mySwipersell .swiper-button-next:hover,
+.mySwipersell .swiper-button-prev:hover {
+  border-color: #565454;
+  color: #565454 !important;
+}
+.textsell{
+  width: 170px;
+}

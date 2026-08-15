@@ -1,0 +1,120 @@
+/* .mega-menu {
+    padding-left: 50px;
+    border-left: 1px solid #d0d0d0;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.mega-menu-text {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.mega-menu-item {
+    position: relative;
+}
+
+.mega-menu-item > .main-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 180px;
+    margin: 0;
+    padding: 10px 0;
+    list-style: none;
+    background-color: #fff;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+.mega-menu:hover .mega-menu-item > .main-menu {
+    visibility: visible;
+    opacity: 1;
+}
+
+.mega-menu-item > .main-menu > li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 10px;
+    transition: all 0.2s ease-in-out;
+}
+
+.mega-menu-item > .main-menu > li > a {
+    display: block;
+    width: 100%;
+    padding: 5px 0;
+    color: #333;
+    text-decoration: none;
+}
+
+.mega-menu-item > .main-menu > li:hover {
+    background-color: #ecf0f1;
+}
+
+.mega-menu-item > .main-menu > li > .mega-submenu {
+    position: absolute;
+    top: 0;
+    right: 100%;
+    width: 1155px;
+    min-height: 300px;
+    display: flex;
+    margin: 0;
+    padding: 20px;
+    list-style: none;
+    background-color: #fff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.2s ease-in-out;
+}
+
+.mega-menu-item > .main-menu > li:hover > .mega-submenu {
+    visibility: visible;
+    opacity: 1;
+}
+
+.mega-menu-item > .main-menu > li > .mega-submenu > li {
+    width: 25%;
+    padding: 0 10px;
+}
+
+.mega-menu-item > .main-menu > li > .mega-submenu > li > a {
+    display: block;
+    padding: 0 8px;
+    border-right: 2px solid #ed1944;
+    color: #333;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.mega-menu-item > .main-menu > li > .mega-submenu > li > ul {
+    position: static;
+    width: auto;
+    display: block;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+    visibility: visible;
+    opacity: 1;
+}
+
+.mega-menu-item > .main-menu > li > .mega-submenu > li > ul > li {
+    padding: 5px 0;
+}
+
+.mega-menu-item > .main-menu > li > .mega-submenu > li > ul > li > a {
+    color: #62666d;
+    font-size: 13px;
+    font-weight: 350;
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+}
+
+.mega-menu-item > .main-menu > li > .mega-submenu > li > ul > li > a:hover {
+    color: #ed1944;
+} */

@@ -1,0 +1,159 @@
+.fullshegeft {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  .content {
+    display: flex;
+    width: 88%;
+    height: inherit;
+    background-color: #d42d4e;
+    border-radius: 22px;
+    .right {
+      width: 14%;
+      padding: 38px 0px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      align-items: center;
+      .hours {
+        display: flex;
+        gap: 4px;
+        align-items: center;
+        color: whitesmoke;
+        .hour {
+          font-size: 12px;
+          padding: 8px 6px;
+          border-radius: 8px;
+          background-color: whitesmoke;
+          color: black;
+        }
+      }
+      a {
+        text-decoration: none;
+        font-size: 11px;
+        background-color: whitesmoke;
+        padding: 6px 14px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: rgb(50, 46, 46);
+      }
+    }
+    .left {
+      width: 86%;
+      padding: 18px 0px;
+      .swiper {
+        width: 100%;
+        height: 100%;
+      }
+
+      .swiper-slide {
+        display: flex;
+        text-align: center;
+        font-size: 18px;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+}
+.shegeftcards {
+  width: 100%;
+  flex-direction: column;
+  font-size: 10px;
+  background-color: white;
+}
+.textitem {
+
+  width: 100%;
+  text-justify: right;
+  text-align: right;
+  font-size: 14px;
+  padding: 8px;
+}
+.cost {
+  width: 100%;
+  .top {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: end;
+    align-items: center;
+    gap: 8px;
+    .off {
+      padding: 2px 6px;
+      background-color: #d42d4e;
+      color: whitesmoke;
+      border-radius: 10px;
+    }
+    span {
+      color: black;
+      opacity: 0.3;
+      text-decoration: line-through;
+      font-size: 12px;
+    }
+  }
+  .bottom {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    font-size: 16px;
+  }
+}
+.firstshegeft {
+  border-radius: 0px 8px 8px 0px;
+  img {
+    border-radius: 0px 8px 0px 0px;
+  }
+}
+
+.lastshegeft {
+  background-color: white;
+  width: 100%;
+  height: 100%;
+  .lastshegeftitem {
+    width: 100%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    
+    a{
+        text-decoration: none;
+        font-size: 12px;
+        color: #3f4064;
+    }
+  }
+}
+.mySwipershegeft {
+  --swiper-navigation-color: #bdbdbd;
+}
+
+.mySwipershegeft .swiper-button-next,
+.mySwipershegeft .swiper-button-prev {
+  width: 28px !important;
+  height: 28px !important;
+  border: 1px solid #7d7878;
+  border-radius: 50%;
+  background: #fff;
+  color: #7d7878 !important;
+  margin-top: -14px;
+  padding: 8px;
+}
+
+
+.mySwipershegeft .swiper-button-next:hover,
+.mySwipershegeft .swiper-button-prev:hover {
+  border-color: #565454;
+  color: #565454 !important;
+}
+

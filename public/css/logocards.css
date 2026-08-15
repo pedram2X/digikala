@@ -1,0 +1,32 @@
+.grid {
+  width: 100%;
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  .gridItems {
+    width: 93%;
+    height: inherit;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    .items {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      img {
+        width: 50px;
+      }
+    }
+  }
+}
+.more {
+  padding: 12px 15px;
+  border-radius: 50%;
+  background-color: #f0f0f1;
+}
+.text {
+    width: 80px;
+    text-align: center;
+}

@@ -1,0 +1,18 @@
+.fullgrid-4{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0px;
+    .mainfourthgrid{
+        width: 88%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        object-fit: cover;
+        object-position: center;
+        gap: 12px;
+         img{
+            width: 589px;
+            border-radius: 21px;
+         }
+    }
+}
